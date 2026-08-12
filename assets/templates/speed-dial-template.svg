@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="480" height="480" viewBox="0 0 480 480" version="1.1"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+  <title>Aygo Underground Dash - Speed Dial Template</title>
+  <desc>Editable starter template. Export base.png with movable layers hidden. Export needle.png with only the needle layer visible.</desc>
+  <defs>
+    <radialGradient id="screenGlow" cx="50%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#222936" stop-opacity="0.85"/>
+      <stop offset="58%" stop-color="#090b10" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#010204" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g inkscape:groupmode="layer" inkscape:label="00_screen_guide" id="layer-screen-guide">
+    <circle cx="240" cy="240" r="238" fill="none" stroke="#6f7b8c" stroke-width="2" stroke-dasharray="8 8" opacity="0.45"/>
+    <line x1="240" y1="0" x2="240" y2="480" stroke="#6f7b8c" stroke-width="1" opacity="0.35"/>
+    <line x1="0" y1="240" x2="480" y2="240" stroke="#6f7b8c" stroke-width="1" opacity="0.35"/>
+    <circle cx="240" cy="240" r="5" fill="#ffffff"/>
+    <text x="252" y="235" fill="#ffffff" font-size="14" font-family="Arial">pivot 240,240</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="01_base_background_export" id="layer-base-background">
+    <circle cx="240" cy="240" r="238" fill="url(#screenGlow)"/>
+    <circle cx="240" cy="240" r="224" fill="none" stroke="#151b24" stroke-width="18" opacity="0.85"/>
+    <circle cx="240" cy="240" r="176" fill="#08090d" opacity="0.92"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="02_outer_arcs_static" id="layer-outer-arcs">
+    <path d="M 70 330 A 205 205 0 0 1 389 69" fill="none" stroke="#36afd4" stroke-width="38" stroke-linecap="butt" filter="url(#softGlow)"/>
+    <path d="M 389 69 A 205 205 0 0 1 438 166" fill="none" stroke="#941922" stroke-width="38" stroke-linecap="butt" filter="url(#softGlow)"/>
+    <path d="M 90 341 A 180 180 0 0 1 417 206" fill="none" stroke="#ffffff" stroke-width="28" opacity="0.18"/>
+    <path d="M 107 327 A 160 160 0 0 1 397 211" fill="none" stroke="#050609" stroke-width="34"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="03_dot_steps_static" id="layer-dot-steps">
+    <circle cx="106" cy="333" r="8" fill="#ffffff"/>
+    <circle cx="89" cy="283" r="8" fill="#ffffff"/>
+    <circle cx="99" cy="227" r="8" fill="#ffffff"/>
+    <circle cx="128" cy="178" r="8" fill="#ffffff"/>
+    <circle cx="174" cy="141" r="8" fill="#ffffff"/>
+    <circle cx="229" cy="126" r="8" fill="#ffffff"/>
+    <circle cx="286" cy="134" r="8" fill="#ffffff"/>
+    <circle cx="337" cy="162" r="8" fill="#ffffff"/>
+    <circle cx="377" cy="207" r="8" fill="#ffffff"/>
+    <circle cx="397" cy="264" r="8" fill="#ffffff"/>
+    <circle cx="392" cy="321" r="8" fill="#ffffff"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="04_inner_panel_static" id="layer-inner-panel">
+    <path d="M 104 170 C 153 88 319 96 373 170 L 389 316 C 319 361 190 370 111 311 C 76 263 76 210 104 170 Z" fill="#050609" opacity="0.96"/>
+    <path d="M 39 374 C 139 369 293 371 401 355 L 386 401 C 277 425 141 421 28 408 Z" fill="#9ca2a6" opacity="0.78"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="05_center_art_static_replace_me" id="layer-center-art">
+    <path d="M 135 244 L 205 189 L 182 189 L 284 118 L 257 171 L 338 148 L 294 193 L 225 212 L 268 224 L 210 244 L 250 263 L 151 291 Z"
+          fill="#252b32" stroke="#dce8f8" stroke-width="7" stroke-linejoin="round"/>
+    <text x="240" y="330" fill="#6b7787" font-size="14" text-anchor="middle" font-family="Arial">replace this center art</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="06_fuel_icon_static" id="layer-fuel-icon">
+    <g transform="translate(330,102) rotate(24)">
+      <path d="M -18 -16 H 1 A 5 5 0 0 1 6 -11 V 20 H -18 Z" fill="none" stroke="#ffffff" stroke-width="4"/>
+      <path d="M 5 -9 L 19 3 V 24" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+      <line x1="-12" y1="-6" x2="-2" y2="-6" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="07_text_position_guides_hide_for_base" id="layer-text-guide">
+    <text x="326" y="235" fill="#ffffff" font-size="38" font-family="Arial" font-style="italic">N</text>
+    <text x="316" y="300" fill="#ffffff" font-size="62" font-family="Arial" font-weight="700">000</text>
+    <text x="324" y="336" fill="#ffffff" font-size="30" font-family="Arial" font-weight="700">KM/H</text>
+    <text x="352" y="120" fill="#ffffff" font-size="30" font-family="Arial" font-weight="700" transform="rotate(24 352 120)">66%</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="08_shift_triangle_export_separate" id="layer-shift-triangle">
+    <path d="M 287 220 L 307 258 L 267 258 Z" fill="#ffffff"/>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="09_needle_export_separate" id="layer-needle">
+    <path d="M 240 240 L 366 199 L 370 209 L 246 252 Z" fill="#e8eef7" stroke="#5a6674" stroke-width="2"/>
+    <circle cx="240" cy="240" r="11" fill="#8c949e" stroke="#f1f5fb" stroke-width="2"/>
+    <text x="252" y="274" fill="#ffffff" font-size="13" font-family="Arial">hide other layers, export page as needle.png</text>
+  </g>
+
+  <g inkscape:groupmode="layer" inkscape:label="10_export_notes" id="layer-export-notes">
+    <text x="20" y="456" fill="#b8c6d8" font-size="14" font-family="Arial">
+      Export base.png: hide 00, 07, 08, 09, 10. Export needle.png: show only 09.
+    </text>
+  </g>
+</svg>

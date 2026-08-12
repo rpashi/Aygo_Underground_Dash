@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aygo Underground Dash Simulator</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="dash-stage" aria-label="Digital gauge simulation">
+        <div class="round-screen-grid" aria-label="Main round speed screen simulation">
+          <canvas class="round-screen round-screen-large" id="speedCanvas" width="420" height="420" aria-label="Round speed and gear screen"></canvas>
+        </div>
+      </section>
+
+      <aside class="control-panel" aria-label="Simulator controls">
+        <div class="brand-block">
+          <p class="eyebrow">Toyota Aygo auxiliary display</p>
+          <h1>Underground Dash</h1>
+        </div>
+
+        <div class="mode-tabs" role="group" aria-label="Simulator mode">
+          <button id="manualModeButton" type="button" class="active">Manual</button>
+          <button id="dynamicModeButton" type="button">Dynamic</button>
+        </div>
+
+        <div class="manual-controls" id="manualControls">
+          <label>
+            Speed
+            <input id="manualSpeedInput" type="number" min="0" max="180" value="0">
+          </label>
+
+          <label>
+            Gear
+            <select id="manualGearSelect">
+              <option value="N">N</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="R">R</option>
+            </select>
+          </label>
+
+          <button id="applyManualButton" type="button">Apply</button>
+        </div>
+
+        <dl class="telemetry-list">
+          <div>
+            <dt>Speed</dt>
+            <dd><span id="speedValue">0</span> km/h</dd>
+          </div>
+          <div>
+            <dt>Gear</dt>
+            <dd><span id="gearValue">N</span></dd>
+          </div>
+        </dl>
+      </aside>
+    </main>
+
+    <script type="module" src="./src/app.js?v=v1-release"></script>
+  </body>
+</html>

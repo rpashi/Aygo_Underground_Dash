@@ -1,0 +1,21 @@
+.DS_Store
+**/.DS_Store
+
+# Personal Codex notes, not public project docs
+.codex_context/
+
+# Release archives are generated outputs
+*.zip
+
+# Temporary/debug assets
+*_debug_*.svg
+*debug*.svg
+
+# Personal learning notes, kept local only
+docs/design-decisions.md
+docs/hardware-feasibility.md
+docs/inkscape-asset-template.md
+docs/inkscape-cheatsheet.md
+docs/learning-walkthrough.md
+docs/v0-software-walkthrough.md
+docs/verification-matrix.md

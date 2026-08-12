@@ -1,0 +1,20 @@
+{
+  "name": "aygo-underground-dash",
+  "version": "1.0.0",
+  "description": "Toyota Aygo auxiliary gauge simulator with NFS Underground-inspired dials, beginner docs, tests, and firmware planning.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "test": "node --test",
+    "check": "npm test"
+  },
+  "keywords": [
+    "esp32",
+    "obd2",
+    "automotive",
+    "dashboard",
+    "simulation"
+  ],
+  "license": "MIT",
+  "devDependencies": {}
+}
